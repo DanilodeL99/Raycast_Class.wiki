@@ -1,6 +1,6 @@
 # Home
 
-## Nomes completos dos alunos
+## Nomes dos Integrantes
 - Danilo de Lima Sant'ana Campos
 - Maria Eduarda Rodrigues Fernandes
 
@@ -22,7 +22,7 @@ O projeto utiliza 03 tipos de raycast, instância de prefabs, criação de GameO
 - [Criadores](Criadores)
 
 ## Link do repositório
-[https://github.com/DanilodeL99/Raycast_Class]
+[GitHub: ](https://github.com/DanilodeL99/Raycast_Class)
 
 
 
