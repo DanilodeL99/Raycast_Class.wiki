@@ -1,9 +1,3 @@
-
----
-
-# 9) Assets utilizados
-
-```md
 # Assets utilizados
 
 - Mini First Person Controller da Unity Asset Store, usado como base para o movimento do jogador em primeira pessoa.
